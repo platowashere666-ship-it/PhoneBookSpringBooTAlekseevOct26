@@ -18,15 +18,15 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.*;
 
 @ExtendWith(MockitoExtension.class)
-public class ContactsServiceImplTest {
+class ContactsServiceImplTest {
     @Mock
-    ContactsRepository contactsRepository;
+    private ContactsRepository contactsRepository;
 
     @Mock
-    ContactsConverter contactsConverter;
+    private ContactsConverter contactsConverter;
 
     @InjectMocks
-    ContactsServiceImpl contactsService;
+    private ContactsServiceImpl contactsService;
 
     private ContactDto contactDto;
     private Contact contactModel;
